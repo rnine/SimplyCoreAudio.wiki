@@ -1,5 +1,3 @@
-# Sample Output
-
     + All known devices: [Built-in Input (78), Built-in Line Input (70), Built-in Output (60), Built-in Line Output (51), Built-in Line Output (38), Built-in Digital Output (47), Display Audio (88), LIO-8/4P [454] (101)]
 
     + Default output device is 'LIO-8/4P [454]':
