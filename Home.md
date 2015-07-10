@@ -1,3 +1,3 @@
 Welcome to the AMCoreAudio wiki!
 
-Check [demo sample output](sampleOutput).
+Check [demo sample output](Sample-Output).
